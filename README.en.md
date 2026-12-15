@@ -1,6 +1,8 @@
 [README.en.md](https://github.com/user-attachments/files/36360369/README.en.md)
 # Strinova Weapon DPS / TTK Calculator
 
+[English](README.en.md) | [简体中文](README.md)
+
 Parses weapon wikitext from the Chinese Bilibili Wiki (BWIKI) into structured data, computes **DPS (damage per second)**, **BTK (bullets to kill)** and **TTK (time to kill)** under one consistent model, and outputs an interactive comparison table.
 
 The motivation is simple: in game you cannot see how much real output differs between weapons at the same distance, and no official source provides it. The wiki only lists scattered per-shot damage — nothing combining magazine size, reload time and fire rate. This tool fills that gap.
